@@ -1,8 +1,13 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29 07:55:23",
-  "lead_text": "今日样本中趋势分布较为分散，建议关注高频词与高分报道的交叉区域。",
-  "top_keywords": [],
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30 07:41:04",
+  "lead_text": "从今日样本看，Y2K热度靠前；建议优先跟踪相关品牌动作、秀场叙事与商业转化信号。",
+  "top_keywords": [
+    [
+      "Y2K",
+      1
+    ]
+  ],
   "items": [
     {
       "title": "Miu Miu 2026春夏秀场中的复古运动风重构",
@@ -18,6 +23,31 @@
       "manual_pick": true,
       "score": 10000,
       "cn_summary": "关注点：Miu Miu 2026春夏秀场中的复古运动风重构。聚焦廓形、材质与商业化潜力。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
+    },
+    {
+      "title": "Y2K Golden Globes Beauty Looks Worth Revisiting: Frosted Eyeshadow, Glossy Lips and More",
+      "link": "https://wwd.com/beauty-industry-news/beauty-features/y2k-golden-globes-beauty-looks-1239504129/",
+      "summary": "A look back at the Golden Globes red carpet beauty moments that defined 2000 to 2009.",
+      "published": "Wed, 30 Dec 2026 06:00:00 +000",
+      "source": "WWD",
+      "tags": [
+        "趋势:Y2K",
+        "风格:Y2K"
+      ],
+      "score": 4,
+      "cn_summary": "关注点：Y2K Golden Globes Beauty Looks Worth Revisiting: Frosted Eyeshadow, Glossy Lips and More。A look back at the Golden Globes red carpet beauty moments that defined 2000 to 2009.。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
+    },
+    {
+      "title": "The 7 Holy Grail Vintage Pieces The Vogue Editors Are Hunting For in 2027",
+      "link": "https://www.vogue.com/article/seven-holy-grail-vintage-items-for-2027",
+      "summary": "Seven staffers reveal the second-hand fashion they’re coveting for the new year, from Phoebe Philo-era Céline to Prada skirts.",
+      "published": "Tue, 29 Dec 2026 11:00:00 +000",
+      "source": "Vogue",
+      "tags": [
+        "品牌:Prada"
+      ],
+      "score": 1,
+      "cn_summary": "关注点：The 7 Holy Grail Vintage Pieces The Vogue Editors Are Hunting For in 2027。Seven staffers reveal the second-hand fashion they’re coveting for the new year, from Phoebe Philo-era Cél。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
     },
     {
       "title": "The Best Bottega Veneta Handbags (and Their Histories) to Shop Right Now, From the Giorno to the Jodie",
@@ -47,7 +77,7 @@
       "title": "Gucci Fall 1997 Ready-to-Wear",
       "link": "https://www.vogue.com/fashion-shows/fall-1997-ready-to-wear/gucci",
       "summary": "",
-      "published": "Tue, 29 Dec 2026 07:51:49 +000",
+      "published": "Wed, 30 Dec 2026 07:36:50 +000",
       "source": "Vogue",
       "tags": [
         "品牌:Gucci"
@@ -56,52 +86,104 @@
       "cn_summary": "关注点：Gucci Fall 1997 Ready-to-Wear。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
     },
     {
-      "title": "The Best Foundation for Dry Skin Puts Hydration First",
-      "link": "https://www.vogue.com/article/foundation-for-dry-skin",
-      "summary": "From Chanel, YSL Beauty, Westman Atelier, and more, the best foundations for dry skin hydrate, soothe, and protect your complexion with ease.",
-      "published": "Sun, 27 Dec 2026 12:00:00 +000",
+      "title": "Kim Bekker Exits Isabel Marant",
+      "link": "https://www.vogue.com/article/kim-bekker-exits-isabel-marant",
+      "summary": "Isabel Marant will return to the creative leadership of the house.",
+      "published": "Tue, 29 Dec 2026 13:48:44 +000",
       "source": "Vogue",
-      "tags": [
-        "品牌:Chanel"
-      ],
-      "score": 1,
-      "cn_summary": "关注点：The Best Foundation for Dry Skin Puts Hydration First。From Chanel, YSL Beauty, Westman Atelier, and more, the best foundations for dry skin hydrate, soothe, and protect your comple。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
+      "tags": [],
+      "score": 0,
+      "cn_summary": "关注点：Kim Bekker Exits Isabel Marant。Isabel Marant will return to the creative leadership of the house.。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
     },
     {
-      "title": "Gucci Spring 1997 Ready-to-Wear",
-      "link": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/gucci",
+      "title": "Smoky Eyes And Sleek Ponytails: The Best Royal Beauty Looks Of 2026",
+      "link": "https://www.vogue.com/article/best-royal-beauty-looks-of-2026",
+      "summary": "It’s been an eventful year for the royal family, with plenty of noteworthy beauty moments along the way. From Kate’s teak brunette hair to Meghan’s smoky eyes, here’s our pick of the standout royal beauty looks of 2026.",
+      "published": "Tue, 29 Dec 2026 13:30:00 +000",
+      "source": "Vogue",
+      "tags": [],
+      "score": 0,
+      "cn_summary": "关注点：Smoky Eyes And Sleek Ponytails: The Best Royal Beauty Looks Of 2026。It’s been an eventful year for the royal family, with plenty of noteworthy beauty moments along the way. From Ka。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
+    },
+    {
+      "title": "This Year’s Five Smallest Styling Tricks With the Biggest Impact",
+      "link": "https://www.vogue.com/article/this-years-five-smallest-styling-tricks-with-the-biggest-impact",
+      "summary": "New year, new you? Don't scrap the closet completely—sometimes all your wardrobe needs is a subtle styling trick. Check out our favorite trends we hope to take into 2027.",
+      "published": "Tue, 29 Dec 2026 13:00:00 +000",
+      "source": "Vogue",
+      "tags": [],
+      "score": 0,
+      "cn_summary": "关注点：This Year’s Five Smallest Styling Tricks With the Biggest Impact。New year, new you? Don't scrap the closet completely—sometimes all your wardrobe needs is a subtle styling trick. C。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
+    },
+    {
+      "title": "Baroque! Jacquard Velvet! Lace! There are the 8 Biggest Nail-Art Trends of 2027",
+      "link": "https://www.vogue.com/article/nail-art-trends-2027",
+      "summary": "From Baroque designs to romantic lace decals, celebrity nail artists Betina Goldstein, Emi Kudo, and Elle Gerstein break down the eight biggest nail art designs they think will be huge in the new year.",
+      "published": "Tue, 29 Dec 2026 13:00:00 +000",
+      "source": "Vogue",
+      "tags": [],
+      "score": 0,
+      "cn_summary": "关注点：Baroque! Jacquard Velvet! Lace! There are the 8 Biggest Nail-Art Trends of 2027。From Baroque designs to romantic lace decals, celebrity nail artists Betina Goldstein, Emi Kudo, and。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
+    },
+    {
+      "title": "Ralph Lauren Fall 1995 Ready-to-Wear",
+      "link": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/ralph-lauren",
       "summary": "",
-      "published": "Tue, 29 Dec 2026 07:51:49 +000",
+      "published": "Wed, 30 Dec 2026 07:36:50 +000",
       "source": "Vogue",
-      "tags": [
-        "品牌:Gucci"
-      ],
-      "score": 1,
-      "cn_summary": "关注点：Gucci Spring 1997 Ready-to-Wear。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
+      "tags": [],
+      "score": 0,
+      "cn_summary": "关注点：Ralph Lauren Fall 1995 Ready-to-Wear。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
     },
     {
-      "title": "Why Luxury Fashion Is Bringing Back Its Most Coveted 2000s-era Shoes, From Louboutin to Miu Miu",
-      "link": "https://wwd.com/footwear-news/shoe-trends/luxury-fashion-2000s-shoes-comeback-trend-1239502901/",
-      "summary": "Stylist Leon Gray told FN how Millennial buying power and demand on the secondhand market may be fueling the return of archival shoe styles.",
-      "published": "Tue, 29 Dec 2026 07:00:00 +000",
-      "source": "WWD",
-      "tags": [
-        "品牌:Miu Miu"
-      ],
-      "score": 1,
-      "cn_summary": "关注点：Why Luxury Fashion Is Bringing Back Its Most Coveted 2000s-era Shoes, From Louboutin to Miu Miu。Stylist Leon Gray told FN how Millennial buying power and demand on the secondhand m。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
+      "title": "5 Wedding Dress Trends We Spotted on Vogue Brides in 2026",
+      "link": "https://www.vogue.com/article/top-wedding-dress-trends-vogue-brides-2026",
+      "summary": "Planning a wedding? Look to Vogue brides for inspiration: From re-imagined minis to classic ballgowns, these are the 2026 wedding dress trends worth bookmarking for your own day.",
+      "published": "Tue, 29 Dec 2026 11:00:00 +000",
+      "source": "Vogue",
+      "tags": [],
+      "score": 0,
+      "cn_summary": "关注点：5 Wedding Dress Trends We Spotted on Vogue Brides in 2026。Planning a wedding? Look to Vogue brides for inspiration: From re-imagined minis to classic ballgowns, these are the 2026 。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
     },
     {
-      "title": "Louis Vuitton Goes Deep With Epi Collection",
-      "link": "https://wwd.com/accessories-news/leather-goods/louis-vuitton-epi-collection-leather-2027-1239503240/",
-      "summary": "The French luxury giant will dedicate windows worldwide to a new, more supple iteration of the grained leather — along with a series of pop-up animations.",
-      "published": "Tue, 29 Dec 2026 05:01:00 +000",
-      "source": "WWD",
-      "tags": [
-        "品牌:Louis Vuitton"
-      ],
-      "score": 1,
-      "cn_summary": "关注点：Louis Vuitton Goes Deep With Epi Collection。The French luxury giant will dedicate windows worldwide to a new, more supple iteration of the grained leather — along with a series of 。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
+      "title": "Vogue’s Guide to the Lingerie Brands to Know in 2026",
+      "link": "https://www.vogue.com/article/best-lingerie-brands",
+      "summary": "These are the best lingerie brands for all bodies, styles, and price ranges. Whether it’s comfort or confidence, shop Natori, Skims, Fleur du Mal and more.",
+      "published": "Tue, 29 Dec 2026 11:00:00 +000",
+      "source": "Vogue",
+      "tags": [],
+      "score": 0,
+      "cn_summary": "关注点：Vogue’s Guide to the Lingerie Brands to Know in 2026。These are the best lingerie brands for all bodies, styles, and price ranges. Whether it’s comfort or confidence, shop Natori, S。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
+    },
+    {
+      "title": "Fashion Forecast: a Tarot Reader and Astrologer Predict 2027 Trends",
+      "link": "https://www.vogue.com/article/fashion-forecast-a-tarot-reader-and-astrologer-predict-2027-trends",
+      "summary": "Vogue asked a tarot reader and astrologer to predict 2027 trends.",
+      "published": "Tue, 29 Dec 2026 11:00:00 +000",
+      "source": "Vogue",
+      "tags": [],
+      "score": 0,
+      "cn_summary": "关注点：Fashion Forecast: a Tarot Reader and Astrologer Predict 2027 Trends。Vogue asked a tarot reader and astrologer to predict 2027 trends.。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
+    },
+    {
+      "title": "Ode to a Soft Belly",
+      "link": "https://www.vogue.com/article/ode-to-a-soft-belly",
+      "summary": "“Virtually every person I speak with expresses a version of this: Soft stomachs are sexy, arousing, aesthetically pleasing, divine, erotic, not just tolerable but deeply lovable, worthy of admiration and worship. I love soft bellies and find them hot, each of ",
+      "published": "Tue, 29 Dec 2026 10:00:00 +000",
+      "source": "Vogue",
+      "tags": [],
+      "score": 0,
+      "cn_summary": "关注点：Ode to a Soft Belly。“Virtually every person I speak with expresses a version of this: Soft stomachs are sexy, arousing, aesthetically pleasing, divine, erotic, not just tolerable b。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
+    },
+    {
+      "title": "Fashion’s New Favorite Color Is Coming for Your Interiors, Too",
+      "link": "https://www.vogue.com/article/purple-interior-design-trend",
+      "summary": "From high-gloss lilac ceilings to velvety aubergine walls, top interior designers share how to bring purple—the shade that conquered the fall 2026 runways—into your home.",
+      "published": "Tue, 29 Dec 2026 08:00:00 +000",
+      "source": "Vogue",
+      "tags": [],
+      "score": 0,
+      "cn_summary": "关注点：Fashion’s New Favorite Color Is Coming for Your Interiors, Too。From high-gloss lilac ceilings to velvety aubergine walls, top interior designers share how to bring purple—the shade。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
     },
     {
       "title": "16 New Year’s Superstitions From Around the World",
@@ -242,86 +324,6 @@
       "tags": [],
       "score": 0,
       "cn_summary": "关注点：The 22 Best Songs of 2026, According to Vogue Editors。From dance tracks to love songs, post-punk bangers, chart-topping hits, and everything in between, here are the new releases V。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
-    },
-    {
-      "title": "Discover the Best Dresses for Every December Occasion",
-      "link": "https://www.vogue.com/article/dresses",
-      "summary": "Explore the best dresses of the month, from slip dresses to practical everyday knit styles. Shop a wide selection of handpicked Vogue dresses.",
-      "published": "Sun, 27 Dec 2026 13:00:00 +000",
-      "source": "Vogue",
-      "tags": [],
-      "score": 0,
-      "cn_summary": "关注点：Discover the Best Dresses for Every December Occasion。Explore the best dresses of the month, from slip dresses to practical everyday knit styles. Shop a wide selection of handpicke。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
-    },
-    {
-      "title": "Why Drinking Water First Thing in the Morning Is Good for You",
-      "link": "https://www.vogue.com/article/water-first-thing",
-      "summary": "Drinking water first thing in the morning is a simple habit with a ton of benefits. Here's how it may support energy, focus, and hydration.",
-      "published": "Sun, 27 Dec 2026 13:00:00 +000",
-      "source": "Vogue",
-      "tags": [],
-      "score": 0,
-      "cn_summary": "关注点：Why Drinking Water First Thing in the Morning Is Good for You。Drinking water first thing in the morning is a simple habit with a ton of benefits. Here's how it may support energy, 。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
-    },
-    {
-      "title": "From the Archives: The Fantasy of a Perfect New Year’s…",
-      "link": "https://www.vogue.com/article/1999/12/from-the-archives-at-home-in-new-york",
-      "summary": "Imagine, if you will, the perfect New Year’s Eve, the New Year’s Eve of your dreams. That’s exactly what Vogue asked three writers to do.",
-      "published": "Sun, 27 Dec 2026 13:00:00 +000",
-      "source": "Vogue",
-      "tags": [],
-      "score": 0,
-      "cn_summary": "关注点：From the Archives: The Fantasy of a Perfect New Year’s…。Imagine, if you will, the perfect New Year’s Eve, the New Year’s Eve of your dreams. That’s exactly what Vogue asked three w。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
-    },
-    {
-      "title": "Timothée Chalamet’s Year in Looks—From Knicks Merch to Oscar-Worthy Suits",
-      "link": "https://www.vogue.com/slideshow/timothee-chalamet-best-red-carpet-moments-2026",
-      "summary": "Happy birthday, Timmy! The actor has had quite the year, and Vogue is taking a look back at some of his best red carpet moments.",
-      "published": "Sun, 27 Dec 2026 12:00:00 +000",
-      "source": "Vogue",
-      "tags": [],
-      "score": 0,
-      "cn_summary": "关注点：Timothée Chalamet’s Year in Looks—From Knicks Merch to Oscar-Worthy Suits。Happy birthday, Timmy! The actor has had quite the year, and Vogue is taking a look back at some of his be。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
-    },
-    {
-      "title": "Everything 2027 Has in Store for Your Love Life, According to an Astrologer",
-      "link": "https://www.vogue.com/article/2027-love-life-according-to-an-astrologer-horoscopes",
-      "summary": "From a major Mars retrograde to plenty of eclipses, astrologer Annabel Gat breaks down your love horoscopes for the year ahead.",
-      "published": "Sun, 27 Dec 2026 12:00:00 +000",
-      "source": "Vogue",
-      "tags": [],
-      "score": 0,
-      "cn_summary": "关注点：Everything 2027 Has in Store for Your Love Life, According to an Astrologer。From a major Mars retrograde to plenty of eclipses, astrologer Annabel Gat breaks down your love horosco。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
-    },
-    {
-      "title": "How to Navigate an Online Auction Like a Pro",
-      "link": "https://www.vogue.com/article/how-to-buy-from-online-auction",
-      "summary": "Annie Meyers-Shyer shares her tips for decoding the world of online auctions, from the best platforms, to the search terms that render the most unique objects.",
-      "published": "Sun, 27 Dec 2026 12:00:00 +000",
-      "source": "Vogue",
-      "tags": [],
-      "score": 0,
-      "cn_summary": "关注点：How to Navigate an Online Auction Like a Pro。Annie Meyers-Shyer shares her tips for decoding the world of online auctions, from the best platforms, to the search terms that render 。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
-    },
-    {
-      "title": "The Velvet Opera Coat Trend Is Taking Over This Winter—8 Ways to Style It",
-      "link": "https://www.vogue.com/article/velvet-opera-coat-trend",
-      "summary": "From casual weekend looks inspired by Jennifer Lawrence to glamorous evening ensembles, discover eight ways to wear the velvet opera coat trend this winter.",
-      "published": "Sun, 27 Dec 2026 11:00:00 +000",
-      "source": "Vogue",
-      "tags": [],
-      "score": 0,
-      "cn_summary": "关注点：The Velvet Opera Coat Trend Is Taking Over This Winter—8 Ways to Style It。From casual weekend looks inspired by Jennifer Lawrence to glamorous evening ensembles, discover eight way。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
-    },
-    {
-      "title": "What Is Bauhaus? Alex Eagle Explains How to Bring the Aesthetic Home",
-      "link": "https://www.vogue.com/article/eagle-eye-bauhaus",
-      "summary": "Designer and creative director Alex Eagle on why Bauhaus feels so current—and how to bring the style home.",
-      "published": "Sun, 27 Dec 2026 11:00:00 +000",
-      "source": "Vogue",
-      "tags": [],
-      "score": 0,
-      "cn_summary": "关注点：What Is Bauhaus? Alex Eagle Explains How to Bring the Aesthetic Home。Designer and creative director Alex Eagle on why Bauhaus feels so current—and how to bring the style home.。该议题可能对未来两周的单品企划与视觉风格产生外溢影响。"
     }
   ]
 }
